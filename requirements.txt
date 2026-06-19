@@ -1,0 +1,10 @@
+langgraph
+langchain-openai
+langchain-core
+fastapi
+uvicorn
+python-dotenv
+e2b-code-interpreter
+pydantic
+streamlit
+requests
